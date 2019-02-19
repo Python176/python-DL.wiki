@@ -37,3 +37,10 @@ Program:
 
 Output:
 ![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/SVM%20output.PNG)
+
+
+3. Compare the results and report accuracy, precision, F-measure and Recall
+
+ ![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/Naive%20output.PNG)
+
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/SVM%20output.PNG)
