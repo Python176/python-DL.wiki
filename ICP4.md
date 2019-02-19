@@ -1,4 +1,14 @@
 
+ICP 4
+
+Name: Koppanathi.Pujitha
+
+Class ID:12
+
+Team ID: 7
+
+Youtube link: https://youtu.be/r0iu694aSsA
+
 1 . Implement Naïve Bayes method using scikit
 -
 learn 
@@ -9,6 +19,21 @@ esting part
 Evaluate the model on testing part
 
 Program:
-![](         python-DL/ICP4/Naive code-1.PNG       )
-![](         python-DL/ICP4/Naive code-2.PNG       )
+
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/Naive%20code-1.PNG)
 ![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/Naive%20code-2.PNG)
+
+Output:
+
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/Naive%20output.PNG)
+
+2. Implement linear SVM method using scikit library
+Use the same dataset above
+
+Program:
+
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/SVM%20CODE.PNG)
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/SVM%20CODE-2.PNG)
+
+Output:
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/SVM%20output.PNG)
