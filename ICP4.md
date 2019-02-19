@@ -11,3 +11,4 @@ Evaluate the model on testing part
 Program:
 ![](         python-DL/ICP4/Naive code-1.PNG       )
 ![](         python-DL/ICP4/Naive code-2.PNG       )
+![](https://raw.githubusercontent.com/Python176/python-DL/master/ICP4/Naive%20code-2.PNG)
